@@ -11,7 +11,9 @@ Python:Pyside6,Pywebview,Flask,FastAPI,Django...
 
 Java:Spring,SpringBoot...
 
-Nodejs:Vue.js,React...
+Nodejs:Vue.js,React,Electron
+
+kid:Scratch
 
 ---
 ## 📊 GitHub Stats
