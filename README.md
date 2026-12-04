@@ -7,10 +7,9 @@ A developer who loves building practical Web & Desktop applications
 
 ---
 ## 🛠️ Tech Stack
-Backend & Desktop Development
-
-Frontend Development
-
+Python:Pyside6,Pywebview,Flask,FastAPI,Django...
+Java:Spring,SpringBoot
+Nodejs
 
 ---
 ## 📊 GitHub Stats
