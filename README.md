@@ -9,9 +9,9 @@ A developer who loves building practical Web & Desktop applications
 ## 🛠️ Tech Stack
 Python:Pyside6,Pywebview,Flask,FastAPI,Django...
 
-Java:Spring,SpringBoot
+Java:Spring,SpringBoot...
 
-Nodejs:Vue.js,React
+Nodejs:Vue.js,React...
 
 ---
 ## 📊 GitHub Stats
