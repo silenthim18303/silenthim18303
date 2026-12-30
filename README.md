@@ -1,6 +1,7 @@
 <div align="center">
 
-https://github.com/user-attachments/assets/46bc23e9-8567-4f81-a16b-52abb83368ab
+<img width="1138" height="640" alt="pyisland_github" src="https://github.com/user-attachments/assets/b2402604-f947-4f09-99b1-817ab1ae1cfe" />
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=800&color=70A5FD&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B;I'm+silenthim18303;Python+backend+%26+desktop+developer;Building+Pyisland+projects)](https://github.com/silenthim18303)
 
